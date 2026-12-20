@@ -4,7 +4,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,50:6d28d9,100:7c3aed&height=220&section=header&text=MARQUE%20JOLIE&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Brand%20pages%20with%20AI&descAlignY=60&descSize=18" width="100%" alt="MARQUE JOLIE"/>
 
-**By Nathália Carvalho** · Biologist + Fullstack Developer
+**By Nathália Carvalho** · Biologist + Software Engineer
 
 </div>
 
@@ -59,7 +59,7 @@ See this and other projects in my [portfolio](https://nathycarvalhodev.github.io
 
 ## 8. About the author
 
-I am Nathália Carvalho, a fullstack developer working with automation and AI in production and a biologist from UERJ. At Territorialize, I led the junior automation and AI team. See my other projects in my [portfolio](https://nathycarvalhodev.github.io/) and on [GitHub](https://github.com/nathycarvalhodev).
+I am Nathália Carvalho, a software engineer and fullstack developer working with automation and AI in production and a biologist from UERJ. At Territorialize, I led the junior automation and AI team. See my other projects in my [portfolio](https://nathycarvalhodev.github.io/) and on [GitHub](https://github.com/nathycarvalhodev).
 
 ## What I did on this project
 
