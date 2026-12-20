@@ -60,3 +60,14 @@ Veja este e outros projetos no meu [portfólio](https://nathycarvalhodev.github.
 ## 8. Sobre a autora
 
 Sou Nathália Carvalho, desenvolvedora fullstack com automação e IA em produção e bióloga pela UERJ. Na Territorialize, liderei a equipe júnior de automação e IA. Veja meus outros projetos no [portfólio](https://nathycarvalhodev.github.io/) e no [GitHub](https://github.com/nathycarvalhodev).
+
+## O que eu fiz neste projeto
+
+Na Territorialize, liderei a equipe júnior e conduzi o desenho do fluxo com IA, da análise de imagem à exportação, além da documentação e do treinamento. Cuidei para a pessoa manter o controle no editor, mesmo com a IA sugerindo paleta, tipografia e mockups.
+
+## Apresentação do projeto
+
+Baixe a apresentação completa, com problema, solução, funcionalidades e impacto:
+
+- [Baixar apresentação PT](https://nathycarvalhodev.github.io/slides/marque-jolie.pdf.b64)
+- [Download presentation EN](https://nathycarvalhodev.github.io/slides/marque-jolie-en.pdf.b64)

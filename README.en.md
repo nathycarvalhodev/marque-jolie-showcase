@@ -60,3 +60,14 @@ See this and other projects in my [portfolio](https://nathycarvalhodev.github.io
 ## 8. About the author
 
 I am Nathália Carvalho, a fullstack developer working with automation and AI in production and a biologist from UERJ. At Territorialize, I led the junior automation and AI team. See my other projects in my [portfolio](https://nathycarvalhodev.github.io/) and on [GitHub](https://github.com/nathycarvalhodev).
+
+## What I did on this project
+
+At Territorialize, I led the junior team and guided the AI workflow design, from image analysis to export, as well as the documentation and the training. I made sure the person stays in control in the editor, even with AI suggesting the palette, the typography and the mockups.
+
+## Project presentation
+
+Download the full presentation, with the problem, the solution, the features and the impact:
+
+- [Baixar apresentação PT](https://nathycarvalhodev.github.io/slides/marque-jolie.pdf.b64)
+- [Download presentation EN](https://nathycarvalhodev.github.io/slides/marque-jolie-en.pdf.b64)
